@@ -169,6 +169,7 @@ pub fn print(section: Option<String>) -> anyhow::Result<()> {
         service_type: "hotel8:loyalty",
         subdomain: "hotel8-loyalty",
         health_path: "/v1/health",
+        exposure: "internal",
         // Admin scopes for org/env-admin role inheritance (runtime-registered
         // via vertical enroll -- the platform never hardcodes these).
         admin_scopes: &[
