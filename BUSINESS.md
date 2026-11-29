@@ -24,7 +24,7 @@
 | Redemption catalog | Admin-curatable rewards with point costs |
 | Redemptions | Redeem rewards (catalog and POS table-side) |
 | Expiry | Program-authored expiry windows |
-| Admin console | RFW pages incl. shared Shield admin |
+| Admin console | SDUI pages incl. shared Shield admin |
 
 **What the service does NOT own (business boundary)**
 

@@ -6,7 +6,7 @@
 (`loyalty.programs`, `members`, `point_transactions`, `tier_rules`,
 `redemption_catalog`, `redemptions` + `loyalty.tier` / `loyalty.txn_type`
 enums + `loyalty.outbox` / `loyalty.audit_journal`); event family `loyalty`;
-the stay-points direct consumer; RFW admin pages.
+the stay-points direct consumer; SDUI admin pages.
 
 **NOT owned:** guest identity (Sentin8:Auth), guest profiles/stays
 (hotel8:pms; the member-link is PMS's field), reward usage at tables
