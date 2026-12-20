@@ -791,6 +791,7 @@ pub async fn link_to_guest_profile(
     // B1: profile update goes through the PMS HTTP API - no cross-service SQL.
     let _profile = state
         .pms_client
+        .for_tenant(env_id)
         .set_loyalty_number(property_id, guest_profile_id, &member_number)
         .await
         .map_err(|e| {
